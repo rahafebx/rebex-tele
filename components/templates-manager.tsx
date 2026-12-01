@@ -287,7 +287,7 @@ export function TemplatesManager() {
         </div>
         <div
           ref={listRef}
-          className="max-h-[28rem] overflow-y-auto overscroll-contain"
+          className="max-h-[40rem] overflow-y-auto overscroll-contain"
         >
           {initialLoading ? (
             <div className="flex items-center justify-center gap-2 p-8 text-[15px] text-[var(--muted)]">

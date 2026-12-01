@@ -429,7 +429,7 @@ export function SchedulesManager({
         </div>
         <div
           ref={listRef}
-          className="max-h-[36rem] overflow-y-auto overscroll-contain"
+          className="max-h-[50rem] overflow-y-auto overscroll-contain"
         >
           {initialLoading ? (
             <div className="flex items-center justify-center gap-2 p-8 text-[15px] text-[var(--muted)]">
